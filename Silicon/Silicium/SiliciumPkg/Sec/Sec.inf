@@ -40,9 +40,11 @@
   PrePiHobListPointerLib
   CacheMaintenanceLib
   MemoryMapHelperLib
+  IoLib
   MemoryInitPeiLib
   PlatformPeiLib
   SerialPortLib
+  RamLogLib
   PrintLib
   TimerLib
   HobLib
